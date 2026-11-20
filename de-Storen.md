@@ -1,8 +1,8 @@
-<!-- languages --> [English](Covers) · **Deutsch** · [Français](fr-Stores) · [Italiano](it-Tapparelle)
+[English](Covers) · **Deutsch** · [Français](fr-Stores) · [Italiano](it-Tapparelle) <!-- languages -->
 
 # Storen
 
-Lamellenstoren, Rollstoren und Markisen sind Storen-Entitäten mit **Öffnen**, **Schliessen** und **Stopp**. Sie zeigen *öffnet* und *schliesst* live an, auch wenn sie von der Wand aus bewegt werden.
+Lamellenstoren, Rollstoren und Markisen sind Storen-Entitäten mit **Öffnen**, **Schliessen** und **Stopp**. Diese zeigen *öffnet* und *schliesst* live an, auch wenn sie von der Wand aus bewegt werden.
 
 ## Was das zApp meldet
 
@@ -32,36 +32,36 @@ Es gibt drei Wege, die Laufzeiten zu erhalten:
 
 ### 1. Kalibrieren (empfohlen)
 
-Drücken Sie die Taste **Kalibrieren** der Store oder rufen Sie die Aktion [`zeptrionair.calibrate`](de-Aktionen#store-kalibrieren) auf. Die Store:
+Drücke die Taste **Kalibrieren** der Store oder rufe die Aktion [`zeptrionair.calibrate`](de-Aktionen#store-kalibrieren) auf. Die Store:
 
 1. fährt ganz hoch;
 2. fährt ganz runter (misst *nach unten*);
 3. fährt ganz hoch (misst *nach oben*);
 4. kehrt an ihre vorherige Stelle zurück, falls ihre Position bekannt war.
 
-Eine Benachrichtigung zeigt das Ergebnis, zum Beispiel *Office Shade kalibriert: Laufzeit hoch 36.4 s, runter 35.3 s.* Die Positionsschätzung schaltet sich ein. Die Kalibrierung dauert etwa drei volle Fahrten. **Stoppen Sie die Store währenddessen nicht:** Stoppen oder Umkehren bricht die Kalibrierung ab, ohne etwas zu ändern.
+Eine Benachrichtigung zeigt das Ergebnis, zum Beispiel *Office Shade kalibriert: Laufzeit hoch 36.4 s, runter 35.3 s.* Die Positionsschätzung schaltet sich ein. Die Kalibrierung dauert etwa drei volle Fahrten. **Stoppe die Store währenddessen nicht:** Stoppen oder Umkehren bricht die Kalibrierung ab, ohne etwas zu ändern.
 
 ### 2. Laufzeiten lernen (standardmässig eingeschaltet)
 
-Mit eingeschaltetem *Laufzeiten lernen* aktualisiert jede volle Fahrt von einer Endlage zur anderen, die niemand gestoppt hat, die Zeit dieser Richtung. Die Positionsschätzung schaltet sich von selbst ein, sobald beide Zeiten bekannt sind, sofern Sie die Storen-Einstellungen nicht mit ausgeschaltetem *Position schätzen* gespeichert haben. Sie müssen die Store nur je einmal ganz öffnen und ganz schliessen.
+Mit eingeschaltetem *Laufzeiten lernen* aktualisiert jede volle Fahrt von einer Endlage zur anderen, die niemand gestoppt hat, die Zeit dieser Richtung. Die Positionsschätzung schaltet sich von selbst ein, sobald beide Zeiten bekannt sind. Schaltest du sie danach aus, bleibt sie aus. Du musst die Store nur je einmal ganz öffnen und ganz schliessen.
 
 ### 3. Von Hand eingeben
 
-Messen Sie mit einer Stoppuhr eine volle Fahrt in jede Richtung, geben Sie beide Zeiten in den [Optionen](de-Optionen#storen) ein und schalten Sie *Position schätzen* ein. Um Ihre Zeiten zu behalten, schalten Sie *Laufzeiten lernen* aus: Sonst ersetzt die nächste volle Fahrt sie durch die gemessenen.
+Miss mit einer Stoppuhr eine volle Fahrt in jede Richtung, gib beide Zeiten in den [Optionen](de-Optionen#storen) ein und schalte *Position schätzen* ein. Um deine Zeiten zu behalten, schalte *Laufzeiten lernen* aus: Sonst ersetzt die nächste volle Fahrt sie durch die gemessenen.
 
 ## Position setzen
 
 Bei bekannter Position fährt **Position setzen** die Store dorthin und stoppt sie. Das Setzen von 0 % oder 100 % schliesst bzw. öffnet sie einfach, sodass die Store genau in der Endlage endet.
 
-Ist die Position unbekannt (zum Beispiel direkt nach der Einrichtung), antwortet Home Assistant *Die aktuelle Position ist unbekannt. Fahre die Store zuerst ganz auf oder ganz zu.* Öffnen oder schliessen Sie sie einmal und versuchen Sie es erneut.
+Ist die Position unbekannt (zum Beispiel direkt nach der Einrichtung), antwortet Home Assistant *Die aktuelle Position ist unbekannt. Fahre die Store zuerst ganz auf oder ganz zu.* Öffne oder schliesse sie einmal und versuche es erneut.
 
 ## Schritt-Tasten
 
-*Schritt hoch* und *Schritt runter* bewegen die Store für kurze Zeit (die Option *Schrittdauer*, Standard 250 ms). Verwenden Sie sie für Feineinstellungen oder um die Lamellen von Lamellenstoren ohne [Wendezeit](de-Lamellen) zu wenden. Die Aktion [`zeptrionair.move_step`](de-Aktionen#store-um-einen-schritt-fahren) macht dasselbe mit beliebiger Dauer.
+*Schritt hoch* und *Schritt runter* bewegen die Store für kurze Zeit (die Option *Schrittdauer*, Standard 250 ms). Verwende sie für Feineinstellungen oder um die Lamellen von Lamellenstoren ohne [Wendezeit](de-Lamellen) zu wenden. Die Aktion [`zeptrionair.move_step`](de-Aktionen#store-um-einen-schritt-fahren) macht dasselbe mit beliebiger Dauer.
 
 ## Genauigkeit
 
-Mit kalibrierten Zeiten ist die Schätzung auf wenige Prozent genau. Sie driftet, wenn die Store durch etwas bewegt wird, das die Integration nicht deuten kann. Jede volle Fahrt bis zu einer Endlage korrigiert sie.
+Mit kalibrierten Zeiten ist die Schätzung auf wenige Prozent genau. Die Schätzung driftet, wenn die Store durch etwas bewegt wird, das die Integration nicht deuten kann. Jede volle Fahrt bis zu einer Endlage korrigiert sie.
 
 ## Verwandte Seiten
 

@@ -1,4 +1,4 @@
-<!-- languages --> **English** · [Deutsch](de-Einrichtung) · [Français](fr-Configuration) · [Italiano](it-Configurazione)
+**English** · [Deutsch](de-Einrichtung) · [Français](fr-Configuration) · [Italiano](it-Configurazione) <!-- languages -->
 
 # Setup
 

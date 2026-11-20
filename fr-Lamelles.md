@@ -1,4 +1,4 @@
-<!-- languages --> [English](Slats) · [Deutsch](de-Lamellen) · **Français** · [Italiano](it-Lamelle)
+[English](Slats) · [Deutsch](de-Lamellen) · **Français** · [Italiano](it-Lamelle) <!-- languages -->
 
 # Lamelles
 

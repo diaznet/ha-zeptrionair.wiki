@@ -1,4 +1,4 @@
-<!-- languages --> [English](Scenes) · [Deutsch](de-Szenen) · **Français** · [Italiano](it-Scene)
+[English](Scenes) · [Deutsch](de-Szenen) · **Français** · [Italiano](it-Scene) <!-- languages -->
 
 # Scènes
 

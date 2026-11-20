@@ -1,4 +1,4 @@
-<!-- languages --> [English](FAQ) · **Deutsch** · [Français](fr-FAQ) · [Italiano](it-FAQ)
+[English](FAQ) · **Deutsch** · [Français](fr-FAQ) · [Italiano](it-FAQ) <!-- languages -->
 
 # FAQ
 
@@ -12,7 +12,7 @@ Ein Tastendruck oder eine Zustandsänderung erscheint innerhalb von Sekundenbruc
 
 ## Warum zeigt meine Store keine Position?
 
-Das zApp meldet nur *Motor läuft* oder *steht*. Die Position wird aus den Laufzeiten geschätzt. Drücken Sie einmal **Kalibrieren**, siehe [Storen](de-Storen#positionsschätzung).
+Das zApp meldet nur *Motor läuft* oder *steht*. Die Position wird aus den Laufzeiten geschätzt. Drücke einmal **Kalibrieren**, siehe [Storen](de-Storen#positionsschätzung).
 
 ## Warum ist meine Lamellenstore beim Abrufen einer Szene zuerst hochgefahren?
 
@@ -36,8 +36,8 @@ Das zApp meldet einen Dimmer nur als ein oder aus. Home Assistant merkt sich die
 
 ## Werden meine Daten irgendwohin gesendet?
 
-Nein. Aus dem Diagnose-Download, den Sie selbst für einen Fehlerbericht erstellen, sind Host, Seriennummer, MAC-Adresse und Namen entfernt.
+Nein. Aus dem Diagnose-Download, den du selbst für einen Fehlerbericht erstellst, sind Host, Seriennummer, MAC-Adresse und Namen entfernt.
 
 ## Welche zApps werden unterstützt?
 
-Siehe [Unterstützte Hardware](de-Startseite#unterstützte-hardware). Ungetestete Hardware ist willkommen: Bitte melden Sie, wie sie funktioniert.
+Siehe [Unterstützte Hardware](de-Startseite#unterstützte-hardware). Ungetestete Hardware ist willkommen: Bitte melde, wie sie funktioniert.

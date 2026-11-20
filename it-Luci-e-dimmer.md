@@ -1,4 +1,4 @@
-<!-- languages --> [English](Lights-and-dimmers) · [Deutsch](de-Lichter-und-Dimmer) · [Français](fr-Lumieres-et-variateurs) · **Italiano**
+[English](Lights-and-dimmers) · [Deutsch](de-Lichter-und-Dimmer) · [Français](fr-Lumieres-et-variateurs) · **Italiano** <!-- languages -->
 
 # Luci e dimmer
 

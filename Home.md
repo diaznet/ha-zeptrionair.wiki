@@ -1,4 +1,4 @@
-<!-- languages --> **English** · [Deutsch](de-Startseite) · [Français](fr-Accueil) · [Italiano](it-Home)
+**English** · [Deutsch](de-Startseite) · [Français](fr-Accueil) · [Italiano](it-Home) <!-- languages -->
 
 # Feller zeptrionAir for Home Assistant
 

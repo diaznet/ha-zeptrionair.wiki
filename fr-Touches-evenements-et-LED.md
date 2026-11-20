@@ -1,4 +1,4 @@
-<!-- languages --> [English](Keys-events-and-LEDs) · [Deutsch](de-Tasten-Ereignisse-und-LEDs) · **Français** · [Italiano](it-Tasti-eventi-e-LED)
+[English](Keys-events-and-LEDs) · [Deutsch](de-Tasten-Ereignisse-und-LEDs) · **Français** · [Italiano](it-Tasti-eventi-e-LED) <!-- languages -->
 
 # Touches, événements et LED
 

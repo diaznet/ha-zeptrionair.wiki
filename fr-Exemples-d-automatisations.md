@@ -1,4 +1,4 @@
-<!-- languages --> [English](Automation-examples) · [Deutsch](de-Automationsbeispiele) · **Français** · [Italiano](it-Esempi-di-automazioni)
+[English](Automation-examples) · [Deutsch](de-Automationsbeispiele) · **Français** · [Italiano](it-Esempi-di-automazioni) <!-- languages -->
 
 # Exemples d'automatisations
 

@@ -1,4 +1,4 @@
-<!-- languages --> **English** · [Deutsch](de-Smartbuttons) · [Français](fr-Smartbuttons) · [Italiano](it-Smartbutton)
+**English** · [Deutsch](de-Smartbuttons) · [Français](fr-Smartbuttons) · [Italiano](it-Smartbutton) <!-- languages -->
 
 # Smartbuttons
 

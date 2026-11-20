@@ -1,16 +1,16 @@
-<!-- languages --> [English](Setup) · **Deutsch** · [Français](fr-Configuration) · [Italiano](it-Configurazione)
+[English](Setup) · **Deutsch** · [Français](fr-Configuration) · [Italiano](it-Configurazione) <!-- languages -->
 
 # Einrichtung
 
 ## Ein zApp hinzufügen
 
-**Automatisch:** zApps in Ihrem Netzwerk werden erkannt (mDNS `_zapp._tcp`, `_http._tcp` bei älterer Firmware, und DHCP). Sie erscheinen unter **Einstellungen → Geräte & Dienste** als *Entdeckt*. Klicken Sie auf **Hinzufügen** und bestätigen Sie.
+**Automatisch:** zApps in deinem Netzwerk werden erkannt (mDNS `_zapp._tcp`, `_http._tcp` bei älterer Firmware, und DHCP). Diese erscheinen unter **Einstellungen → Geräte & Dienste** als *Entdeckt*. Klicke auf **Hinzufügen** und bestätige.
 
-**Manuell:** **Einstellungen → Geräte & Dienste → Integration hinzufügen → Feller zeptrionAir**, geben Sie dann den Hostnamen oder die IP-Adresse des zApp ein, zum Beispiel `zapp-12345678` oder `192.168.1.50`.
+**Manuell:** **Einstellungen → Geräte & Dienste → Integration hinzufügen → Feller zeptrionAir**, gib dann den Hostnamen oder die IP-Adresse des zApp ein, zum Beispiel `zapp-12345678` oder `192.168.1.50`.
 
-Fügen Sie jedes zApp einmal hinzu. Jedes zApp ist ein eigener Eintrag.
+Füge jedes zApp einmal hinzu. Jedes zApp ist ein eigener Eintrag.
 
-> **Tipp:** Geben Sie jedem zApp eine feste IP-Adresse (eine DHCP-Reservierung in Ihrem Router). Die Erkennung funktioniert nicht immer über WLAN-Netze oder VLANs hinweg, und manche zApps antworten schlecht darauf.
+> **Tipp:** Gib jedem zApp eine feste IP-Adresse (eine DHCP-Reservierung in deinem Router). Die Erkennung funktioniert nicht immer über WLAN-Netze oder VLANs hinweg, und manche zApps antworten schlecht darauf.
 
 ## Adresse ändern
 
@@ -39,15 +39,15 @@ Jedes zApp wird zu einem **Gerät** (dem Hub). Jeder verwendete Kanal wird zu ei
 | Tasten *Szene 1-4 abrufen*, *Szene 1-4 speichern* | nein | [Szenen](de-Szenen) |
 | Tasten *Schritt hoch*, *Schritt runter*, *Kalibrieren* (Storen) | ja | [Storen](de-Storen) |
 
-Um eine standardmässig deaktivierte Entität zu aktivieren: Öffnen Sie die Geräteseite, klicken Sie auf die Zeile mit den ausgeblendeten Entitäten (*+N Entitäten nicht angezeigt*), wählen Sie die Entität und dann **⚙ → Aktiviert**.
+Um eine standardmässig deaktivierte Entität zu aktivieren: Öffne die Geräteseite, klicke auf die Zeile mit den ausgeblendeten Entitäten (*+N Entitäten nicht angezeigt*), wähle die Entität und dann **⚙ → Aktiviert**.
 
 ## Entitäts-IDs
 
-Home Assistant bildet Entitäts-IDs aus dem Bereich und dem Kanalnamen. Ein Kanal «Kitchen Shade» im Bereich «Kitchen» wird zu `cover.kitchen_kitchen_shade`. Sie können jede Entitäts-ID in ihren Einstellungen umbenennen. Die Beispiele in diesem Wiki verwenden kurze IDs wie `cover.office_shade`.
+Home Assistant bildet Entitäts-IDs aus dem Bereich und dem Kanalnamen. Ein Kanal «Kitchen Shade» im Bereich «Kitchen» wird zu `cover.kitchen_kitchen_shade`. Du kannst jede Entitäts-ID in ihren Einstellungen umbenennen. Die Beispiele in diesem Wiki verwenden kurze IDs wie `cover.office_shade`.
 
 ## Namen im zApp
 
-Die Kanalnamen und Gruppen stammen aus dem zApp (festgelegt mit der Feller-zeptrion-App). Um die in Home Assistant verwendeten Namen zurück ins zApp zu schreiben, verwenden Sie die Aktion [`zeptrionair.write_name`](de-Aktionen#name-ins-zapp-schreiben).
+Die Kanalnamen und Gruppen stammen aus dem zApp (festgelegt mit der Feller-zeptrion-App). Um die in Home Assistant verwendeten Namen zurück ins zApp zu schreiben, verwende die Aktion [`zeptrionair.write_name`](de-Aktionen#name-ins-zapp-schreiben).
 
 ## Einstellungen
 

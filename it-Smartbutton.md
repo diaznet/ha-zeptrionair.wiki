@@ -1,4 +1,4 @@
-<!-- languages --> [English](Smartbuttons) · [Deutsch](de-Smartbuttons) · [Français](fr-Smartbuttons) · **Italiano**
+[English](Smartbuttons) · [Deutsch](de-Smartbuttons) · [Français](fr-Smartbuttons) · **Italiano** <!-- languages -->
 
 # Tasti Smart
 

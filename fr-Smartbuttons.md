@@ -1,4 +1,4 @@
-<!-- languages --> [English](Smartbuttons) · [Deutsch](de-Smartbuttons) · **Français** · [Italiano](it-Smartbutton)
+[English](Smartbuttons) · [Deutsch](de-Smartbuttons) · **Français** · [Italiano](it-Smartbutton) <!-- languages -->
 
 # Touches Smart
 

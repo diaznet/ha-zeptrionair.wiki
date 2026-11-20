@@ -1,4 +1,4 @@
-<!-- languages --> [English](Installation) · [Deutsch](de-Installation) · [Français](fr-Installation) · **Italiano**
+[English](Installation) · [Deutsch](de-Installation) · [Français](fr-Installation) · **Italiano** <!-- languages -->
 
 # Installazione
 

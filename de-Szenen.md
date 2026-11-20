@@ -1,12 +1,12 @@
-<!-- languages --> [English](Scenes) · **Deutsch** · [Français](fr-Scenes) · [Italiano](it-Scene)
+[English](Scenes) · **Deutsch** · [Français](fr-Scenes) · [Italiano](it-Scene) <!-- languages -->
 
 # Szenen
 
-Jeder Kanal eines zApp speichert **4 Szenen**. Sie sind im zApp selbst gespeichert und sind dieselben Szenen, die Sie mit den Szenentasten an der Wand oder in der Feller-zeptrion-App speichern und abrufen.
+Jeder Kanal eines zApp speichert **4 Szenen**. Diese sind im zApp selbst gespeichert und sind dieselben Szenen, die du mit den Szenentasten an der Wand oder in der Feller-zeptrion-App speicherst und abrufst.
 
 ## Abrufen und speichern
 
-- **Tasten:** Jeder Kanal hat die Tasten *Szene 1-4 abrufen* und *Szene 1-4 speichern*. Sie sind standardmässig deaktiviert; aktivieren Sie diejenigen, die Sie brauchen (siehe [Einrichtung](de-Einrichtung#geräte-und-entitäten)).
+- **Tasten:** Jeder Kanal hat die Tasten *Szene 1-4 abrufen* und *Szene 1-4 speichern*. Diese sind standardmässig deaktiviert; aktiviere diejenigen, die du brauchst (siehe [Einrichtung](de-Einrichtung#geräte-und-entitäten)).
 - **Aktionen:** [`zeptrionair.recall_scene`](de-Aktionen#szene-abrufen) und [`zeptrionair.store_scene`](de-Aktionen#szene-speichern), für Lichter und Storen, auch mehrere auf einmal.
 
 **Speichern** sichert den aktuellen Zustand als diese Szene, wie das Halten einer Szenentaste an der Wand. Es ersetzt das zuvor Gespeicherte.
@@ -28,15 +28,15 @@ Ein Abruf kann die Store also zuerst nach oben fahren lassen und danach hinunter
 
 Feller empfiehlt, eine Szene einer Lamellenstore zu speichern, nachdem sie zuerst ganz hoch und dann auf die gewünschte Höhe hinunter gefahren ist. Die Szene endet dann mit einer Fahrt nach unten, die auch die Lamellen jedes Mal gleich schliesst.
 
-Wenn Sie über Home Assistant eine Szene einer Lamellenstore speichern, deren Position bekannt ist und die zuletzt von unten kam, erledigt die Integration das für Sie: Sie fährt ganz hoch, zurück hinunter auf dieselbe Höhe und speichert dann die Szene. Eine Benachrichtigung zeigt den Fortschritt.
+Wenn du über Home Assistant eine Szene einer Lamellenstore speicherst, deren Position bekannt ist und die zuletzt von unten kam, erledigt die Integration das für dich: Die Store fährt ganz hoch, zurück hinunter auf dieselbe Höhe, und dann wird die Szene gespeichert. Eine Benachrichtigung zeigt den Fortschritt.
 
 ### Abrufe mitverfolgen
 
 Mit eingeschalteter [Positionsschätzung](de-Storen#positionsschätzung):
 
-- **Über Home Assistant gespeicherte Szenen** werden gemerkt (Attribut `scene_1` … `scene_4`, z. B. `up + 13.9 s`). Ihr Abruf wird genau mitverfolgt, beide Fahrten, und die Store endet an der gespeicherten Position.
+- **Über Home Assistant gespeicherte Szenen** werden gemerkt (Attribut `scene_1` … `scene_4`, z. B. `up + 13.9 s`). Der Abruf dieser Szenen wird genau mitverfolgt, beide Fahrten, und die Store endet an der gespeicherten Position.
 - **Anderswo abgerufene Szenen** (Wandtaste, App, anderes zApp) werden mitverfolgt, wenn die erste Fahrt an ihrer Dauer erkannt werden kann (sie hat eine Endlage erreicht). Die zweite Fahrt wird dann wie jede andere Fahrt verfolgt.
-- **Anderswo gespeicherte Szenen** sind Home Assistant nicht bekannt. Ihr Abruf wird Fahrt für Fahrt verfolgt; kann eine Fahrt nicht gedeutet werden, wird die Position bis zur nächsten vollen Fahrt unbekannt.
+- **Anderswo gespeicherte Szenen** sind Home Assistant nicht bekannt. Der Abruf dieser Szenen wird Fahrt für Fahrt verfolgt; kann eine Fahrt nicht gedeutet werden, wird die Position bis zur nächsten vollen Fahrt unbekannt.
 
 ## Beispiele
 

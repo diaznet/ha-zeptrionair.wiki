@@ -1,4 +1,4 @@
-<!-- languages --> [English](Covers) · [Deutsch](de-Storen) · **Français** · [Italiano](it-Tapparelle)
+[English](Covers) · [Deutsch](de-Storen) · **Français** · [Italiano](it-Tapparelle) <!-- languages -->
 
 # Stores
 
@@ -43,7 +43,7 @@ Une notification affiche le résultat, par exemple *Office Shade calibré : dur�
 
 ### 2. Apprendre les durées de course (activé par défaut)
 
-Avec *Apprendre les durées de course* activé, chaque course complète d'une fin de course à l'autre que personne n'a arrêtée met à jour la durée de ce sens. L'estimation de la position s'active d'elle-même dès que les deux durées sont connues, tant que vous n'avez pas enregistré les réglages du store avec *Estimer la position* désactivé. Il vous suffit d'ouvrir et de fermer complètement le store une fois chacun.
+Avec *Apprendre les durées de course* activé, chaque course complète d'une fin de course à l'autre que personne n'a arrêtée met à jour la durée de ce sens. L'estimation de la position s'active d'elle-même dès que les deux durées sont connues. Si vous la désactivez ensuite, elle reste désactivée. Il vous suffit d'ouvrir et de fermer complètement le store une fois chacun.
 
 ### 3. Les saisir
 

@@ -1,4 +1,4 @@
-<!-- languages --> [English](Options) · [Deutsch](de-Optionen) · **Français** · [Italiano](it-Opzioni)
+[English](Options) · [Deutsch](de-Optionen) · **Français** · [Italiano](it-Opzioni) <!-- languages -->
 
 # Options
 
@@ -20,7 +20,7 @@ Les lumières marche/arrêt n'ont pas de réglages. Un zApp sans store ni variat
 **Interaction des réglages :**
 - *Calibrer* et *Apprendre les durées de course* écrivent les durées mesurées dans *Durée de montée/descente*. Vous les voyez la prochaine fois que vous ouvrez les réglages.
 - *Calibrer* active toujours *Estimer la position*.
-- L'apprentissage n'active l'estimation que si vous n'avez pas enregistré les réglages avec *Estimer la position* désactivé. Si c'est le cas, activez-la vous-même.
+- L'apprentissage active l'estimation dès que les deux durées sont connues. Si vous la désactivez ensuite, elle reste désactivée.
 - Avec *Apprendre les durées de course* activé, une durée que vous avez saisie est remplacée par la prochaine durée mesurée. Désactivez l'apprentissage pour conserver vos propres durées.
 
 ## Variateurs

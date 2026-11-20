@@ -1,4 +1,4 @@
-<!-- languages --> **English** · [Deutsch](de-Fehlerbehebung) · [Français](fr-Depannage) · [Italiano](it-Risoluzione-dei-problemi)
+**English** · [Deutsch](de-Fehlerbehebung) · [Français](fr-Depannage) · [Italiano](it-Risoluzione-dei-problemi) <!-- languages -->
 
 # Troubleshooting
 

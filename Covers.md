@@ -1,4 +1,4 @@
-<!-- languages --> **English** · [Deutsch](de-Storen) · [Français](fr-Stores) · [Italiano](it-Tapparelle)
+**English** · [Deutsch](de-Storen) · [Français](fr-Stores) · [Italiano](it-Tapparelle) <!-- languages -->
 
 # Covers
 
@@ -43,7 +43,7 @@ A notification shows the result, for example *Office Shade calibrated: travel ti
 
 ### 2. Learn travel times (on by default)
 
-With *Learn travel times* on, every full run from one end stop to the other that nobody stopped updates that direction's time. Position estimation turns on by itself once both times are known, as long as you haven't saved the cover settings with *Estimate position* switched off. You only need to open and close the cover fully once each.
+With *Learn travel times* on, every full run from one end stop to the other that nobody stopped updates that direction's time. Position estimation turns on by itself once both times are known. If you switch it off afterwards, it stays off. You only need to open and close the cover fully once each.
 
 ### 3. Type them in
 

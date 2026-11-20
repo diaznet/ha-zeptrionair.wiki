@@ -1,4 +1,4 @@
-<!-- languages --> [English](Covers) · [Deutsch](de-Storen) · [Français](fr-Stores) · **Italiano**
+[English](Covers) · [Deutsch](de-Storen) · [Français](fr-Stores) · **Italiano** <!-- languages -->
 
 # Tapparelle
 
@@ -43,7 +43,7 @@ Una notifica mostra il risultato, ad esempio *Tenda ufficio calibrata: tempo di 
 
 ### 2. Imparare i tempi di corsa (attivo per impostazione predefinita)
 
-Con *Impara i tempi di corsa* attivato, ogni corsa completa da un finecorsa all'altro che nessuno ha fermato aggiorna il tempo di quella direzione. La stima della posizione si attiva da sola quando entrambi i tempi sono noti, a meno che le impostazioni della tenda non siano state salvate con *Stima la posizione* disattivato. Basta aprire e chiudere completamente la tenda una volta ciascuno.
+Con *Impara i tempi di corsa* attivato, ogni corsa completa da un finecorsa all'altro che nessuno ha fermato aggiorna il tempo di quella direzione. La stima della posizione si attiva da sola quando entrambi i tempi sono noti. Se in seguito viene disattivata, resta disattivata. Basta aprire e chiudere completamente la tenda una volta ciascuno.
 
 ### 3. Inserirli manualmente
 

@@ -1,8 +1,8 @@
-<!-- languages --> [English](Actions) · **Deutsch** · [Français](fr-Actions) · [Italiano](it-Azioni)
+[English](Actions) · **Deutsch** · [Français](fr-Actions) · [Italiano](it-Azioni) <!-- languages -->
 
 # Aktionen
 
-Alle Aktionen der Integration mit ihren Feldern. Verwenden Sie sie unter **Entwicklerwerkzeuge → Aktionen**, in Skripten und in Automationen. Ziele können Entitäten, Geräte oder Bereiche sein; verwendet werden nur zeptrionAir-Lichter und -Storen.
+Alle Aktionen der Integration mit ihren Feldern. Verwende sie unter **Entwicklerwerkzeuge → Aktionen**, in Skripten und in Automationen. Ziele können Entitäten, Geräte oder Bereiche sein; verwendet werden nur zeptrionAir-Lichter und -Storen.
 
 | Aktion | Ziele | Zusammenfassung |
 |---|---|---|
@@ -84,7 +84,7 @@ Die Aktion kehrt sofort zurück; die Kalibrierung läuft im Hintergrund. Eine St
 | `name` | nein | zu schreibender Name. Standard: der Name des Kanal-Geräts in Home Assistant |
 | `group` | nein | zu schreibende Gruppe (Raum). Standard: der Bereich des Geräts |
 
-Beide sind je höchstens 32 Bytes lang; längere Texte werden gekürzt. Buchstaben mit Akzent oder Umlaut belegen 2 Bytes.
+Beide sind je höchstens 32 Bytes lang; längere Texte werden gekürzt. Buchstaben mit Akzent belegen 2 Bytes.
 
 ```yaml
 action: zeptrionair.write_name
@@ -94,7 +94,7 @@ target:
 
 ## Smart-Taste programmieren
 
-`zeptrionair.program_smartbutton` programmiert eine Smart-Taste eines zApp. **Das bisherige Programm der Taste wird ersetzt und kann nicht ausgelesen werden.** Das Vorgehen finden Sie unter [Smart-Tasten](de-Smartbuttons).
+`zeptrionair.program_smartbutton` programmiert eine Smart-Taste eines zApp. **Das bisherige Programm der Taste wird ersetzt und kann nicht ausgelesen werden.** Das Vorgehen findest du unter [Smart-Tasten](de-Smartbuttons).
 
 | Feld | Erforderlich | Beschreibung |
 |---|---|---|

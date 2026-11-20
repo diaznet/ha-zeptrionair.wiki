@@ -1,4 +1,4 @@
-<!-- languages --> **English** · [Deutsch](de-Optionen) · [Français](fr-Options) · [Italiano](it-Opzioni)
+**English** · [Deutsch](de-Optionen) · [Français](fr-Options) · [Italiano](it-Opzioni) <!-- languages -->
 
 # Options
 
@@ -20,7 +20,7 @@ On/off lights have no settings. A zApp without covers or dimmers answers *This d
 **How the settings interact:**
 - *Calibrate* and *Learn travel times* write the measured times into *Travel time up/down*. You see them the next time you open the settings.
 - *Calibrate* always switches *Estimate position* on.
-- Learning switches estimation on only if you haven't saved the settings with *Estimate position* off. If you did, switch it on yourself.
+- Learning switches estimation on once both times are known. If you switch it off afterwards, it stays off.
 - With *Learn travel times* on, a time you typed in is replaced by the next measured one. Switch learning off to keep your own times.
 
 ## Dimmers

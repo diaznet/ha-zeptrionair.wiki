@@ -1,4 +1,4 @@
-<!-- languages --> [English](Slats) · **Deutsch** · [Français](fr-Lamelles) · [Italiano](it-Lamelle)
+[English](Slats) · **Deutsch** · [Français](fr-Lamelles) · [Italiano](it-Lamelle) <!-- languages -->
 
 # Lamellen
 
@@ -6,9 +6,9 @@ Lamellenstoren wenden ihre Lamellen, bevor sie zu fahren beginnen: Der erste Tei
 
 ## Einrichten
 
-1. Ermitteln Sie die Wendezeit: Drücken Sie bei ganz hochgefahrener Store kurz *runter* und beobachten Sie die Lamellen. Die Wendezeit ist die Zeit, welche die Lamellen zum vollständigen Wenden brauchen, meist zwischen 1 und 2 Sekunden. Sie können sie auch mit der Taste *Schritt runter* und verschiedenen Werten für *Schrittdauer* ermitteln.
-2. Geben Sie sie als **Lamellen-Wendezeit** in den [Optionen](de-Optionen#storen) der Store ein. 0 bedeutet «keine Lamellen» (der Standard).
-3. Kalibrieren Sie die Store erneut (siehe [Storen](de-Storen#1-kalibrieren-empfohlen)), damit die Laufzeiten die Wendezeit nicht enthalten.
+1. Ermittle die Wendezeit: Drücke bei ganz hochgefahrener Store kurz *runter* und beobachte die Lamellen. Die Wendezeit ist die Zeit, welche die Lamellen zum vollständigen Wenden brauchen, meist zwischen 1 und 2 Sekunden. Du kannst sie auch mit der Taste *Schritt runter* und verschiedenen Werten für *Schrittdauer* ermitteln.
+2. Gib sie als **Lamellen-Wendezeit** in den [Optionen](de-Optionen#storen) der Store ein. 0 bedeutet «keine Lamellen» (der Standard).
+3. Kalibriere die Store erneut (siehe [Storen](de-Storen#1-kalibrieren-empfohlen)), damit die Laufzeiten die Wendezeit nicht enthalten.
 
 ## Verhalten
 
@@ -19,4 +19,4 @@ Lamellenstoren wenden ihre Lamellen, bevor sie zu fahren beginnen: Der erste Tei
 
 ## Ohne Wendezeit
 
-Verwenden Sie die Tasten *Schritt hoch* / *Schritt runter* oder die Aktion [`zeptrionair.move_step`](de-Aktionen#store-um-einen-schritt-fahren), um die Lamellen mit einer kurzen Motorfahrt zu wenden.
+Verwende die Tasten *Schritt hoch* / *Schritt runter* oder die Aktion [`zeptrionair.move_step`](de-Aktionen#store-um-einen-schritt-fahren), um die Lamellen mit einer kurzen Motorfahrt zu wenden.

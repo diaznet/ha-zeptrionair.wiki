@@ -1,23 +1,23 @@
-<!-- languages --> [English](Home) · **Deutsch** · [Français](fr-Accueil) · [Italiano](it-Home)
+[English](Home) · **Deutsch** · [Français](fr-Accueil) · [Italiano](it-Home) <!-- languages -->
 
 # Feller zeptrionAir für Home Assistant
 
-Eine benutzerdefinierte Integration für die WLAN-Schalter **Feller zeptrionAir** (zApp 3340-2-x und 3340-4-x). Sie arbeitet vollständig lokal: keine Cloud, kein Konto. Tastendrücke an den Wandschaltern erscheinen in Home Assistant innerhalb von Sekundenbruchteilen, weil das zApp jede Änderung von sich aus meldet.
+Eine benutzerdefinierte Integration für die WLAN-Schalter **Feller zeptrionAir** (zApp 3340-2-x und 3340-4-x). Die Integration arbeitet vollständig lokal: keine Cloud, kein Konto. Tastendrücke an den Wandschaltern erscheinen in Home Assistant innerhalb von Sekundenbruchteilen, weil das zApp jede Änderung von sich aus meldet.
 
-**Was Sie erhalten:**
+**Was du erhältst:**
 - **Lichter:** Ein/Aus-Kanäle und Dimmer (experimentell).
-- **Storen:** Lamellenstoren, Rollstoren und Markisen. *Offen/geschlossen* wird ohne jede Einrichtung anhand der Endlagen erkannt. Die Position wird aus den Laufzeiten geschätzt, welche die Integration für Sie misst. Lamellenstoren erhalten Lamellensteuerungen.
+- **Storen:** Lamellenstoren, Rollstoren und Markisen. *Offen/geschlossen* wird ohne jede Einrichtung anhand der Endlagen erkannt. Die Position wird aus den Laufzeiten geschätzt, welche die Integration für dich misst. Lamellenstoren erhalten Lamellensteuerungen.
 - **Szenen:** die 4 Szenen jedes Kanals abrufen und speichern. An der Wand abgerufene Szenen werden mitverfolgt.
-- **Tasten:** ein Ereignis für jede Smartfront-Taste und jede Smart-Taste, für Ihre Automationen.
-- **Smart-Tasten:** programmieren Sie sie aus Home Assistant. Danach funktionieren sie ohne Home Assistant.
-- **Smartfront-LEDs:** verwenden Sie die LED hinter jeder Taste als kleine Statusanzeige.
+- **Tasten:** ein Ereignis für jede Smartfront-Taste und jede Smart-Taste, für deine Automationen.
+- **Smart-Tasten:** programmiere sie aus Home Assistant. Danach funktionieren sie ohne Home Assistant.
+- **Smartfront-LEDs:** verwende die LED hinter jeder Taste als kleine Statusanzeige.
 
 ## Dokumentation
 
-| Seite | Lesen Sie sie, um … |
+| Seite | Lies sie, um … |
 |---|---|
 | [Installation](de-Installation) | die Integration zu installieren, zu aktualisieren oder zu entfernen |
-| [Einrichtung](de-Einrichtung) | Ihre zApps hinzuzufügen und die erhaltenen Geräte und Entitäten zu verstehen |
+| [Einrichtung](de-Einrichtung) | deine zApps hinzuzufügen und die erhaltenen Geräte und Entitäten zu verstehen |
 | [Lichter und Dimmer](de-Lichter-und-Dimmer) | Ein/Aus-Lichter und Dimmer zu steuern |
 | [Storen](de-Storen) | offen/geschlossen und Positionen für Lamellenstoren, Rollstoren und Markisen zu erhalten |
 | [Lamellen](de-Lamellen) | die Lamellen einer Lamellenstore zu wenden |
@@ -37,6 +37,6 @@ Eine benutzerdefinierte Integration für die WLAN-Schalter **Feller zeptrionAir*
 | 3340-2-B, Firmware 01.08.28: Ein/Aus-Lichter, Lamellenstoren und Rollstoren, Smartfront | auf echten Geräten getestet |
 | 3340-2-A, 3340-4-A/B, Dimmer, Markisen, Sensorfronten, Firmware vor 01.08 | sollte funktionieren, **ungetestet** |
 
-Haben Sie ungetestete Hardware? Bitte [eröffnen Sie ein Issue](https://github.com/diaznet/ha-zeptrionair/issues) und hängen Sie einen Diagnose-Download an (siehe [Fehlerbehebung](de-Fehlerbehebung#ein-problem-melden)).
+Hast du ungetestete Hardware? Bitte [eröffne ein Issue](https://github.com/diaznet/ha-zeptrionair/issues) und hänge einen Diagnose-Download an (siehe [Fehlerbehebung](de-Fehlerbehebung#ein-problem-melden)).
 
 Erfordert Home Assistant **2025.2** oder neuer. Nicht mit der Feller AG verbunden und nicht von ihr unterstützt.

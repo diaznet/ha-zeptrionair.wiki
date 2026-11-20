@@ -1,21 +1,21 @@
-<!-- languages --> [English](Smartbuttons) · **Deutsch** · [Français](fr-Smartbuttons) · [Italiano](it-Smartbutton)
+[English](Smartbuttons) · **Deutsch** · [Français](fr-Smartbuttons) · [Italiano](it-Smartbutton) <!-- languages -->
 
 # Smart-Tasten
 
-Eine **Smart-Taste** ist eine Taste auf einer Smartfront, die beim Drücken HTTP-Anfragen an andere zApps (oder andere Geräte) sendet. Sie funktioniert direkt zwischen den Geräten, auch wenn Home Assistant nicht läuft. Die Integration kann Smart-Tasten programmieren, wie es die Feller-zeptrion-App tut.
+Eine **Smart-Taste** ist eine Taste auf einer Smartfront, die beim Drücken HTTP-Anfragen an andere zApps (oder andere Geräte) sendet. Dabei funktioniert sie direkt zwischen den Geräten, auch wenn Home Assistant nicht läuft. Die Integration kann Smart-Tasten programmieren, wie es die Feller-zeptrion-App tut.
 
 > **Noch nicht auf echter Hardware überprüft.** Die Programmierung folgt der dokumentierten API von Feller und ist gegen ein simuliertes Gerät getestet. Rückmeldungen sind willkommen.
 
-> ⚠️ **Das Programmieren ersetzt das bisherige Programm der Taste.** Das zApp kann das alte Programm nicht zurückgeben, deshalb kann es nicht wiederhergestellt werden. Programmieren Sie nur eine Smart-Taste, die Sie zu überschreiben bereit sind.
+> ⚠️ **Das Programmieren ersetzt das bisherige Programm der Taste.** Das zApp kann das alte Programm nicht zurückgeben, deshalb kann es nicht wiederhergestellt werden. Programmiere nur eine Smart-Taste, die du zu überschreiben bereit bist.
 
-Jede Smart-Taste hat ausserdem eine Ereignis-Entität *Smart-Taste N*, sodass Sie sie in Automationen verwenden können, ganz ohne sie zu programmieren. Siehe [Tasten, Ereignisse und LEDs](de-Tasten-Ereignisse-und-LEDs).
+Jede Smart-Taste hat ausserdem eine Ereignis-Entität *Smart-Taste N*, sodass du sie in Automationen verwenden kannst, ganz ohne sie zu programmieren. Siehe [Tasten, Ereignisse und LEDs](de-Tasten-Ereignisse-und-LEDs).
 
 ## Eine Smart-Taste programmieren
 
-1. Rufen Sie die Aktion [`zeptrionair.program_smartbutton`](de-Aktionen#smart-taste-programmieren) auf (**Entwicklerwerkzeuge → Aktionen** oder ein Skript). Wählen Sie das **zApp** mit der Smart-Taste und listen Sie die Befehle auf.
+1. Rufe die Aktion [`zeptrionair.program_smartbutton`](de-Aktionen#smart-taste-programmieren) auf (**Entwicklerwerkzeuge → Aktionen** oder ein Skript). Wähle das **zApp** mit der Smart-Taste und liste die Befehle auf.
 2. Die Integration prüft zuerst das Programm. Stimmt etwas nicht (unbekannte Entität, ungültiger Befehl, zu lang), bricht sie mit einem Fehler ab, und nichts blinkt.
 3. Eine Benachrichtigung meldet *Drücke innerhalb von 60 s die blinkende Smart-Taste an ….* Die Smart-Tasten dieses zApp blinken.
-4. Drücken Sie die zu programmierende Smart-Taste.
+4. Drücke die zu programmierende Smart-Taste.
 5. Eine Benachrichtigung bestätigt: *Smart-Taste an … programmiert (N Anfrage(n)).* Wurde nicht rechtzeitig eine Smart-Taste gedrückt, wird nichts geändert.
 
 Das gewählte zApp ist das **zApp-Gerät** (der Hub), nicht ein Kanal-Gerät. Seine Front muss Smart-Tasten unterstützen; andernfalls antwortet die Aktion *Die Front dieses zApp kann keine Smart-Tasten programmieren.*
@@ -45,11 +45,11 @@ data:
   wait: 60
 ```
 
-Um die `device_id` im YAML-Modus zu finden: Wählen Sie das zApp zuerst im UI-Editor und wechseln Sie dann zu YAML.
+Um die `device_id` im YAML-Modus zu finden: Wähle das zApp zuerst im UI-Editor und wechsle dann zu YAML.
 
 ## Rohe Anfragen
 
-Für andere Geräte fügen Sie `requests` im Feller-Format hinzu. Jede Anfrage hat die Felder `req` (Methode), `loc` (Host), `pth` (Pfad) und optional `bdy` (Body), `typ` (Inhaltstyp), `hdr` (Header) und `prt` (Port):
+Für andere Geräte füge `requests` im Feller-Format hinzu. Jede Anfrage hat die Felder `req` (Methode), `loc` (Host), `pth` (Pfad) und optional `bdy` (Body), `typ` (Inhaltstyp), `hdr` (Header) und `prt` (Port):
 
 ```yaml
   requests:

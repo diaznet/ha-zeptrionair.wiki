@@ -1,4 +1,4 @@
-<!-- languages --> [English](Options) · [Deutsch](de-Optionen) · [Français](fr-Options) · **Italiano**
+[English](Options) · [Deutsch](de-Optionen) · [Français](fr-Options) · **Italiano** <!-- languages -->
 
 # Opzioni
 
@@ -20,7 +20,7 @@ Le luci on/off non hanno impostazioni. Uno zApp senza tende né dimmer risponde 
 **Come interagiscono le impostazioni:**
 - *Calibra* e *Impara i tempi di corsa* scrivono i tempi misurati in *Tempo di salita/discesa*. Sono visibili alla successiva apertura delle impostazioni.
 - *Calibra* attiva sempre *Stima la posizione*.
-- L'apprendimento attiva la stima solo se le impostazioni non sono state salvate con *Stima la posizione* disattivato. In tal caso, attivarla manualmente.
+- L'apprendimento attiva la stima non appena entrambi i tempi sono noti. Se in seguito viene disattivata, resta disattivata.
 - Con *Impara i tempi di corsa* attivato, un tempo inserito manualmente viene sostituito dal successivo tempo misurato. Disattivare l'apprendimento per mantenere i propri tempi.
 
 ## Dimmer

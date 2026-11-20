@@ -1,8 +1,8 @@
-<!-- languages --> [English](Automation-examples) · **Deutsch** · [Français](fr-Exemples-d-automatisations) · [Italiano](it-Esempi-di-automazioni)
+[English](Automation-examples) · **Deutsch** · [Français](fr-Exemples-d-automatisations) · [Italiano](it-Esempi-di-automazioni) <!-- languages -->
 
 # Automationsbeispiele
 
-Fertige Automationen. Ersetzen Sie die Entitäts-IDs durch Ihre eigenen; die Ereignis-Entitäten der Tasten befinden sich am zApp-Gerät (siehe [Tasten, Ereignisse und LEDs](de-Tasten-Ereignisse-und-LEDs)). Fügen Sie jede unter **Einstellungen → Automationen & Szenen → Automation erstellen → ⋮ → In YAML bearbeiten** ein.
+Fertige Automationen. Ersetze die Entitäts-IDs durch deine eigenen; die Ereignis-Entitäten der Tasten befinden sich am zApp-Gerät (siehe [Tasten, Ereignisse und LEDs](de-Tasten-Ereignisse-und-LEDs)). Füge jede unter **Einstellungen → Automationen & Szenen → Automation erstellen → ⋮ → In YAML bearbeiten** ein.
 
 ## Eine Wandtaste schaltet zusätzlich ein Licht an anderer Stelle
 

@@ -1,4 +1,4 @@
-<!-- languages --> **English** · [Deutsch](de-Aktionen) · [Français](fr-Actions) · [Italiano](it-Azioni)
+**English** · [Deutsch](de-Aktionen) · [Français](fr-Actions) · [Italiano](it-Azioni) <!-- languages -->
 
 # Actions
 

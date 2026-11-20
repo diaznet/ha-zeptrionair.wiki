@@ -1,4 +1,4 @@
-<!-- languages --> **English** · [Deutsch](de-FAQ) · [Français](fr-FAQ) · [Italiano](it-FAQ)
+**English** · [Deutsch](de-FAQ) · [Français](fr-FAQ) · [Italiano](it-FAQ) <!-- languages -->
 
 # FAQ
 

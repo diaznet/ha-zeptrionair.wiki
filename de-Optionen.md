@@ -1,4 +1,4 @@
-<!-- languages --> [English](Options) · **Deutsch** · [Français](fr-Options) · [Italiano](it-Opzioni)
+[English](Options) · **Deutsch** · [Français](fr-Options) · [Italiano](it-Opzioni) <!-- languages -->
 
 # Optionen
 
@@ -18,10 +18,10 @@ Ein/Aus-Lichter haben keine Einstellungen. Ein zApp ohne Storen oder Dimmer antw
 | **Schrittdauer** | 250 ms | 100–32000 ms | wie lange *Schritt hoch* / *Schritt runter* und `move_step` die Store bewegen |
 
 **Wie die Einstellungen zusammenwirken:**
-- *Kalibrieren* und *Laufzeiten lernen* schreiben die gemessenen Zeiten in *Laufzeit nach oben/unten*. Sie sehen sie beim nächsten Öffnen der Einstellungen.
+- *Kalibrieren* und *Laufzeiten lernen* schreiben die gemessenen Zeiten in *Laufzeit nach oben/unten*. Du siehst sie beim nächsten Öffnen der Einstellungen.
 - *Kalibrieren* schaltet *Position schätzen* immer ein.
-- Das Lernen schaltet die Schätzung nur ein, wenn Sie die Einstellungen nicht mit ausgeschaltetem *Position schätzen* gespeichert haben. Falls doch, schalten Sie sie selbst ein.
-- Mit eingeschaltetem *Laufzeiten lernen* wird eine von Ihnen eingegebene Zeit durch die nächste gemessene ersetzt. Schalten Sie das Lernen aus, um Ihre eigenen Zeiten zu behalten.
+- Das Lernen schaltet die Schätzung ein, sobald beide Zeiten bekannt sind. Schaltest du sie danach aus, bleibt sie aus.
+- Mit eingeschaltetem *Laufzeiten lernen* wird eine von dir eingegebene Zeit durch die nächste gemessene ersetzt. Schalte das Lernen aus, um deine eigenen Zeiten zu behalten.
 
 ## Dimmer
 
