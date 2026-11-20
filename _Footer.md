@@ -1,0 +1,1 @@
+[Feller zeptrionAir for Home Assistant](https://github.com/diaznet/ha-zeptrionair) · [Issues](https://github.com/diaznet/ha-zeptrionair/issues) · [Changelog](https://github.com/diaznet/ha-zeptrionair/blob/main/CHANGELOG.md)
