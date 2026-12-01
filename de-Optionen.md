@@ -27,4 +27,4 @@ Ein/Aus-Lichter haben keine Einstellungen. Ein zApp ohne Storen oder Dimmer antw
 
 | Einstellung | Standard | Bereich | Bedeutung |
 |---|---|---|---|
-| **Gesamte Dimmzeit** | 3400 ms | 500–32000 ms | Millisekunden, um von 0 % auf 100 % zu dimmen, verwendet zum Erreichen einer gewünschten Helligkeit. Siehe [Lichter und Dimmer](de-Lichter-und-Dimmer#dimmer) |
+| **Gesamte Dimmzeit** | 5500 ms | 500–32000 ms | Millisekunden, um von 0 % auf 100 % zu dimmen, verwendet zum Erreichen einer gewünschten Helligkeit. Siehe [Lichter und Dimmer](de-Lichter-und-Dimmer#dimmer) |

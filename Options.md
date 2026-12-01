@@ -27,4 +27,4 @@ On/off lights have no settings. A zApp without covers or dimmers answers *This d
 
 | Setting | Default | Range | Meaning |
 |---|---|---|---|
-| **Full dimming time** | 3400 ms | 500–32000 ms | milliseconds to dim from 0 % to 100 %, used to reach a requested brightness. See [Lights and dimmers](Lights-and-dimmers#dimmers) |
+| **Full dimming time** | 5500 ms | 500–32000 ms | milliseconds to dim from 0 % to 100 %, used to reach a requested brightness. See [Lights and dimmers](Lights-and-dimmers#dimmers) |

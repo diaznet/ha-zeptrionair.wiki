@@ -27,4 +27,4 @@ Le luci on/off non hanno impostazioni. Uno zApp senza tende né dimmer risponde 
 
 | Impostazione | Predefinito | Intervallo | Significato |
 |---|---|---|---|
-| **Tempo di regolazione completo** | 3400 ms | 500–32000 ms | millisecondi per passare da 0 % a 100 %, usati per raggiungere una luminosità richiesta. Vedere [Luci e dimmer](it-Luci-e-dimmer#dimmer) |
+| **Tempo di regolazione completo** | 5500 ms | 500–32000 ms | millisecondi per passare da 0 % a 100 %, usati per raggiungere una luminosità richiesta. Vedere [Luci e dimmer](it-Luci-e-dimmer#dimmer) |

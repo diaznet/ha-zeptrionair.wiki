@@ -16,7 +16,7 @@ Dimmer-Kanäle sind Lichter mit einer Helligkeit. Das zApp hat keinen Befehl «H
 - **Eine gewünschte Helligkeit wird durch Dimmen während einer berechneten Zeit erreicht:** von der bekannten Helligkeit aus, wenn das Licht eingeschaltet ist, oder durch Einschalten (100 %) und Herunterdimmen, wenn es ausgeschaltet ist.
 - **Änderungen an der Wand** werden nur als ein/aus erkannt. Nach dem Dimmen an der Wand ist die angezeigte Helligkeit die zuletzt in Home Assistant gesetzte.
 
-Die berechnete Zeit ergibt sich aus der Einstellung *Gesamte Dimmzeit*: die Millisekunden, die ein Dimmer von 0 % bis 100 % braucht (Standard 3400). Fallen die Helligkeiten zu hell oder zu dunkel aus, passe sie in den [Optionen](de-Optionen#dimmer) an.
+Die berechnete Zeit ergibt sich aus der Einstellung *Gesamte Dimmzeit*: die Millisekunden, die ein Dimmer von 0 % bis 100 % braucht (Standard 5500). Fallen die Helligkeiten zu hell oder zu dunkel aus, passe sie in den [Optionen](de-Optionen#dimmer) an.
 
 ## Szenen und Namen
 

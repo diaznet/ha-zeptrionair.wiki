@@ -16,7 +16,7 @@ Dimmer channels are lights with a brightness. The zApp has no "set brightness" c
 - **A requested brightness is reached by dimming for a computed time:** from the known brightness when the light is on, or by switching on (100 %) and dimming down when it is off.
 - **Changes made at the wall** are seen as on/off only. After dimming at the wall, the shown brightness is the last one set in Home Assistant.
 
-The computed time comes from the *Full dimming time* setting: the milliseconds a dimmer needs from 0 % to 100 % (default 3400). If brightnesses come out too bright or too dark, adjust it in the [options](Options#dimmers).
+The computed time comes from the *Full dimming time* setting: the milliseconds a dimmer needs from 0 % to 100 % (default 5500). If brightnesses come out too bright or too dark, adjust it in the [options](Options#dimmers).
 
 ## Scenes and names
 

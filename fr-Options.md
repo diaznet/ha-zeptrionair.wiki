@@ -27,4 +27,4 @@ Les lumières marche/arrêt n'ont pas de réglages. Un zApp sans store ni variat
 
 | Réglage | Par défaut | Plage | Signification |
 |---|---|---|---|
-| **Durée de variation complète** | 3400 ms | 500–32000 ms | millisecondes pour passer de 0 % à 100 %, utilisées pour atteindre une luminosité demandée. Voir [Lumières et variateurs](fr-Lumieres-et-variateurs#variateurs) |
+| **Durée de variation complète** | 5500 ms | 500–32000 ms | millisecondes pour passer de 0 % à 100 %, utilisées pour atteindre une luminosité demandée. Voir [Lumières et variateurs](fr-Lumieres-et-variateurs#variateurs) |

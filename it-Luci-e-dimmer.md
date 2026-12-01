@@ -16,7 +16,7 @@ I canali dimmer sono luci con una luminosità. Lo zApp non dispone di un comando
 - **Una luminosità richiesta viene raggiunta regolando per un tempo calcolato:** a partire dalla luminosità nota quando la luce è accesa, oppure accendendo (100 %) e abbassando la luminosità quando è spenta.
 - **Le modifiche fatte a parete** vengono rilevate solo come acceso/spento. Dopo una regolazione a parete, la luminosità mostrata è l'ultima impostata in Home Assistant.
 
-Il tempo calcolato deriva dall'impostazione *Tempo di regolazione completo*: i millisecondi necessari a un dimmer per passare da 0 % a 100 % (predefinito 3400). Se le luminosità risultano troppo chiare o troppo scure, regolarla nelle [opzioni](it-Opzioni#dimmer).
+Il tempo calcolato deriva dall'impostazione *Tempo di regolazione completo*: i millisecondi necessari a un dimmer per passare da 0 % a 100 % (predefinito 5500). Se le luminosità risultano troppo chiare o troppo scure, regolarla nelle [opzioni](it-Opzioni#dimmer).
 
 ## Scene e nomi
 

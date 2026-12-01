@@ -16,7 +16,7 @@ Les canaux de variateur sont des lumières avec une luminosité. Le zApp n'a pas
 - **Une luminosité demandée est atteinte en variant pendant une durée calculée :** à partir de la luminosité connue lorsque la lumière est allumée, ou en allumant (100 %) puis en diminuant lorsqu'elle est éteinte.
 - **Les changements faits au mur** ne sont vus que comme marche/arrêt. Après une variation au mur, la luminosité affichée est la dernière réglée dans Home Assistant.
 
-La durée calculée provient du réglage *Durée de variation complète* : les millisecondes dont un variateur a besoin pour passer de 0 % à 100 % (par défaut 3400). Si les luminosités obtenues sont trop claires ou trop sombres, ajustez-le dans les [options](fr-Options#variateurs).
+La durée calculée provient du réglage *Durée de variation complète* : les millisecondes dont un variateur a besoin pour passer de 0 % à 100 % (par défaut 5500). Si les luminosités obtenues sont trop claires ou trop sombres, ajustez-le dans les [options](fr-Options#variateurs).
 
 ## Scènes et noms
 
